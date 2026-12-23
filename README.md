@@ -1,0 +1,1 @@
+An interactive, mobile-responsive single-page website for a local lawn care business, featuring hover and scroll animations, clean service sections, and a fast-loading Vercel deployment built to drive local inquiries.
