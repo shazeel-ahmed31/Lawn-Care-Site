@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14532d">
+  <meta name="description" content="Reliable lawn mowing, edging and seasonal yard care in Dallas, Plano and the DFW suburbs. Explore GreenLine Lawn Care packages and build a free quote request.">
+  <title>GreenLine Lawn Care | Dallas–Fort Worth Lawn Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <style>
+    :root{--forest:#14532d;--dark:#103c25;--accent:#10b981;--ink:#202b26;--muted:#58675f;--line:#dce5df;--pale:#f3f7f3;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;color:var(--ink);background:white;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}
+    :focus-visible{outline:3px solid #0b9566;outline-offset:4px}
+    .wrap{width:min(1180px,calc(100% - 64px));margin-inline:auto}
+    .icon{width:22px;height:22px;display:inline-block;flex:none;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid #e4ebe5;backdrop-filter:blur(14px)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:inline-flex;align-items:center;gap:11px;white-space:nowrap;font-weight:800;letter-spacing:-1px;color:var(--forest);font-size:22px;line-height:1.1}
+    .brand-mark{width:43px;height:43px;border-radius:13px;background:var(--forest);display:grid;place-items:center;color:#c5f47a}
+    .brand-mark svg{width:32px;height:32px}
+    .brand small{display:block;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#64736a;font-weight:700;margin-top:4px}
+    .nav-links,.nav-actions{display:flex;align-items:center;gap:25px}
+    .nav-links a,.phone{font-weight:650;font-size:14px;color:#35473b}
+    .nav-links a:hover,.phone:hover{color:#08734b}
+    .phone{display:flex;align-items:center;gap:8px;white-space:nowrap}.phone .icon{width:17px;height:17px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid transparent;border-radius:10px;padding:13px 21px;font-size:15px;font-weight:750;line-height:1.35;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #123c2529}.btn .icon{width:18px;height:18px}
+    .primary{background:var(--forest);color:white}.primary:hover{background:#0d4324}
+    .hero-btn{background:#baf276;color:#14351e}.hero-btn:hover{background:#ccff91}
+    .outline{border-color:#ffffff9c;background:#ffffff10;color:white;backdrop-filter:blur(5px)}.outline:hover{background:#ffffff25}
+    .menu-toggle{display:none;border:1px solid var(--line);border-radius:9px;background:white;color:var(--forest);width:43px;height:43px;align-items:center;justify-content:center}
+    .mobile-nav{display:none}
+    .hero{position:relative;isolation:isolate;min-height:540px;display:flex;align-items:center;background:#214c2d;overflow:hidden}
+    .hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:url('https://images.unsplash.com/photo-1734303023491-db8037a21f09?auto=format&fit=crop&w=2400&q=85');background-size:cover;background-position:center 53%}
+    .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,35,19,.94) 0%,rgba(11,43,23,.83) 32%,rgba(13,43,23,.38) 65%,rgba(13,43,23,.14) 100%),linear-gradient(0deg,rgba(9,31,17,.24),transparent 45%)}
+    .hero-content{padding-block:72px 78px;color:white}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--forest)}
+    .hero .eyebrow{color:#d5f7b7;border:1px solid #c7f4a64d;background:#133f2780;padding:7px 12px;border-radius:100px;letter-spacing:1.4px}
+    .dot{width:8px;height:8px;border-radius:50%;background:#adf078;box-shadow:0 0 0 3px #adf07822}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(43px,5.3vw,76px);line-height:1.045;letter-spacing:-.058em;max-width:790px;font-weight:800;margin:23px 0 18px}
+    h1 span{color:#c0f384}
+    .hero-copy{font-size:clamp(16px,1.6vw,20px);line-height:1.6;max-width:610px;color:#e6f0e8}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:29px}
+    .hero-actions .btn{padding:15px 23px}
+    .location-tag{position:absolute;right:max(32px,calc((100vw - 1180px)/2));bottom:25px;color:white;background:#133d28a8;border:1px solid #ffffff42;border-radius:12px;padding:10px 15px;display:flex;gap:10px;align-items:center;backdrop-filter:blur(10px);font-size:12px;font-weight:650}
+    .location-tag .icon{color:#c0f384}
+    .trust{background:#f5f8f3;border-bottom:1px solid var(--line)}
+    .trust-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:20px 0}
+    .trust-item{display:flex;align-items:center;justify-content:center;gap:12px;font-weight:750;color:#234b30;font-size:15px}
+    .trust-item+.trust-item{border-left:1px solid #d8e3d8}
+    .trust-icon{width:37px;height:37px;display:grid;place-items:center;border-radius:50%;background:#e0efde;color:var(--forest)}
+    .trust-icon .icon{width:20px;height:20px}.trust-item:last-child .trust-icon{color:#946000;background:#fff0c7}
+    section{scroll-margin-top:10px}
+    .section{padding:82px 0}
+    .section-heading{text-align:center;max-width:680px;margin:0 auto 34px}
+    .section-heading .eyebrow::before,.section-heading .eyebrow::after{content:"";width:23px;height:2px;background:#80ad87;border-radius:3px}
+    h2{font-size:clamp(32px,3.7vw,48px);line-height:1.13;letter-spacing:-.045em;color:#153c25;font-weight:800}
+    .section-heading h2{margin:10px 0}
+    .section-heading p,.muted{color:var(--muted);font-size:16px}
+    .services-grid,.pricing-grid,.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .service-card,.price-card,.review-card{border:1px solid var(--line);border-radius:17px;background:white;transition:transform .22s,border-color .22s,box-shadow .22s}
+    .service-card:hover,.price-card:hover,.review-card:hover{transform:translateY(-5px);border-color:#8dc5a1;box-shadow:0 14px 30px #183e2414}
+    .service-card{padding:25px;min-height:185px}
+    .card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}
+    .service-icon{width:47px;height:47px;display:grid;place-items:center;border-radius:13px;background:#e8f4e9;color:var(--forest)}
+    .service-icon .icon{width:25px;height:25px}
+    .card-number{font-size:12px;font-weight:700;color:#829187;letter-spacing:1px}
+    h3{font-size:20px;line-height:1.28;letter-spacing:-.025em;color:#183d28;font-weight:750}
+    .service-card p,.review-card p{font-size:15px;color:var(--muted);margin-top:8px}
+    .pricing{background:var(--pale);border-block:1px solid #e5ece4}
+    .price-card{padding:27px;display:flex;flex-direction:column;position:relative}
+    .price-card.featured{border:2px solid #25804b;padding:26px;box-shadow:0 8px 24px #1a522017}
+    .popular{position:absolute;right:16px;top:16px;border-radius:30px;padding:5px 10px;background:#dff5d0;color:#24522c;font-size:11px;font-weight:800;display:flex;align-items:center;gap:5px}
+    .popular .icon{width:13px;height:13px}
+    .price-card h3{margin:27px 0 8px;font-size:22px}
+    .price{color:var(--forest);font-size:43px;font-weight:800;letter-spacing:-.055em;line-height:1.2}
+    .price small{font-size:14px;letter-spacing:0;color:var(--muted);font-weight:600}
+    .features{list-style:none;padding:17px 0 20px;margin:13px 0 0;border-top:1px solid var(--line);flex:1}
+    .features li{display:flex;gap:9px;align-items:flex-start;font-size:15px;color:#3e5044;margin:9px 0}
+    .features .icon{width:17px;height:17px;color:#16834d;margin-top:3px}
+    .price-card .btn{width:100%;border-color:#b6d1bb;color:var(--forest);background:#f8fbf7}
+    .price-card.featured .btn{background:var(--forest);color:white;border-color:var(--forest)}
+    .local-note{text-align:center;color:var(--muted);font-size:13px;margin-top:20px}
+    .quote-layout{display:grid;grid-template-columns:.86fr 1.14fr;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 12px 35px #153c250d}
+    .quote-info{padding:36px;background:var(--forest);color:#e5f2e7;position:relative;overflow:hidden}
+    .quote-info .eyebrow{color:#bdf18a}.quote-info h2{color:white;margin:12px 0;font-size:clamp(31px,3.2vw,43px)}
+    .quote-info p{color:#d7e9da}
+    .contact-list{display:grid;gap:16px;margin:26px 0}
+    .contact-line{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+    .contact-line .icon{color:#baf276;width:20px;height:20px;margin-top:2px}
+    .contact-line strong{display:block;color:white;font-size:13px}
+    .steps{border-top:1px solid #ffffff35;padding-top:19px;display:grid;gap:12px}
+    .step{display:flex;align-items:center;gap:10px;font-weight:650;font-size:14px}
+    .step b{width:27px;height:27px;border-radius:50%;background:#ffffff1c;color:#c9f79d;display:grid;place-items:center;font-size:12px}
+    .quote-form{padding:34px;background:white}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:flex;flex-direction:column;gap:6px;min-width:0}
+    .field.full{grid-column:1/-1}
+    label{font-size:13px;font-weight:750;color:#294333}
+    input,select,textarea{width:100%;border:1px solid #cbd8ce;border-radius:9px;background:#fff;color:var(--ink);padding:11px 12px;min-height:45px;font-size:15px}
+    input::placeholder,textarea::placeholder{color:#77847b}
+    textarea{resize:vertical;min-height:78px}
+    .quote-form .btn{width:100%;margin-top:18px}
+    .form-note{font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
+    .confirmation{border:1px solid #9acda6;background:#f0f9ee;border-radius:14px;padding:22px}
+    .confirmation h3{display:flex;align-items:center;gap:9px}.confirmation p{font-size:14px;color:var(--muted);margin:9px 0}
+    .confirmation dl{display:grid;grid-template-columns:auto 1fr;gap:7px 14px;font-size:14px;overflow-wrap:anywhere}
+    .confirmation dt{font-weight:700;color:var(--forest)}.confirmation dd{margin:0}
+    .faq{background:#f7f9f6;border-block:1px solid var(--line)}
+    .faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
+    .faq-intro h2{margin:10px 0}.faq-intro p{color:var(--muted)}
+    .faq-list{display:grid;gap:10px}
+    details{border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden}
+    summary{list-style:none;display:flex;justify-content:space-between;gap:15px;align-items:center;cursor:pointer;padding:17px 19px;font-weight:700;color:#254330}
+    summary::-webkit-details-marker{display:none}
+    summary .icon{width:19px;height:19px;transition:transform .25s}
+    details[open] summary .icon{transform:rotate(180deg)}
+    .answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}
+    details[open] .answer{grid-template-rows:1fr}
+    .answer>div{overflow:hidden}.answer p{padding:0 19px 18px;color:var(--muted);font-size:15px}
+    .review-card{padding:24px;display:flex;flex-direction:column}
+    .stars{display:flex;gap:3px;color:#e9a719}.stars .icon{width:18px;height:18px;fill:currentColor;stroke-width:1.3}
+    .review-card p{flex:1;font-size:16px;color:#35463a;margin:13px 0 20px}
+    .review-person{display:flex;align-items:center;gap:11px;border-top:1px solid var(--line);padding-top:16px}
+    .avatar{width:38px;height:38px;border-radius:50%;background:#e2f0df;display:grid;place-items:center;color:var(--forest);font-size:13px;font-weight:800}
+    .review-person strong{display:block;font-size:14px;color:#254330}.review-person small{color:var(--muted);font-size:12px}
+    footer{background:#103c25;color:#e4eee5;padding:46px 0 20px}
+    .footer-grid{display:grid;grid-template-columns:1.5fr .8fr 1fr;gap:30px}
+    footer .brand{color:white}footer .brand-mark{background:#24643b}footer .brand small{color:#c5d9c8}
+    footer p,footer a{font-size:14px;color:#d0e0d2}footer p{margin-top:12px;max-width:340px}
+    footer h3{color:white;font-size:16px;margin-bottom:10px}
+    .footer-links{display:grid;gap:6px}footer a:hover{color:#c0f384}
+    .copyright{border-top:1px solid #ffffff30;margin-top:28px;padding-top:17px;color:#c6d8c8;font-size:12px}
+    .reveal{opacity:1;transform:none}
+    .reveal.pending{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+    .reveal.visible{opacity:1;transform:none}
+    [hidden]{display:none!important}
+    @media(max-width:1000px){.nav-links,.nav-actions{gap:14px}.nav{gap:15px}.phone{font-size:13px}.brand{font-size:19px}.location-tag{display:none}}
+    @media(max-width:820px){.wrap{width:min(100% - 40px,1180px)}.nav{height:68px}.nav-links,.nav-actions{display:none}.menu-toggle{display:flex}.mobile-nav.open{display:grid;padding:8px 20px 20px;gap:5px;border-top:1px solid var(--line)}.mobile-nav a{padding:9px 4px;font-weight:650;color:var(--forest)}.mobile-nav .btn{padding:12px;color:white}.services-grid,.pricing-grid,.reviews-grid{gap:12px}.service-card,.price-card,.review-card{padding:18px}.price-card.featured{padding:17px}.popular{position:static;align-self:flex-start;margin-bottom:0}.price-card h3{margin:8px 0}.price{font-size:35px}.quote-layout{grid-template-columns:1fr 1.2fr}.quote-info,.quote-form{padding:23px}.faq-layout{gap:25px}.section{padding:60px 0}}
+    @media(max-width:640px){.wrap{width:calc(100% - 32px)}.hero{min-height:470px}.hero::before{background-position:61% center}.hero::after{background:linear-gradient(90deg,#0b2b19e8,#103420a6),linear-gradient(0deg,#0b2b1966,transparent)}.hero-content{padding-block:54px}.hero-actions .btn{padding:13px 16px}.trust-inner{grid-template-columns:1fr;padding:8px 0}.trust-item{justify-content:flex-start;padding:7px 12px;font-size:14px}.trust-item+.trust-item{border-left:0;border-top:1px solid #d8e3d8}.trust-icon{width:30px;height:30px}.services-grid,.pricing-grid,.reviews-grid,.quote-layout,.faq-layout,.footer-grid{grid-template-columns:1fr}.service-card{min-height:0}.section-heading{margin-bottom:22px}.section{padding:48px 0}.price-card,.review-card,.service-card{padding:21px}.price-card.featured{padding:20px}.popular{position:absolute;top:17px;right:15px}.price-card h3{margin:25px 0 7px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.quote-info,.quote-form{padding:22px}.faq-layout{gap:20px}.footer-grid{gap:22px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal.pending{opacity:1;transform:none}}
+    /* Typography and visual system */
+    body{font-family:"DM Sans",ui-sans-serif,system-ui,sans-serif}
+    .hero{min-height:clamp(520px,43vw,660px)}
+    .hero::after{background:linear-gradient(90deg,rgba(8,35,19,.9) 0%,rgba(11,43,23,.76) 35%,rgba(13,43,23,.32) 70%,rgba(13,43,23,.12) 100%),linear-gradient(0deg,rgba(9,31,17,.28),transparent 48%)}
+    .hero-content{padding-block:82px 88px}
+    .hero #hero-title{font-family:"Manrope",ui-sans-serif,system-ui,sans-serif;font-size:clamp(48px,5.65vw,88px);font-weight:800;line-height:1.06;letter-spacing:-.065em;max-width:900px;margin:25px 0 22px;color:#fff}
+    .hero #hero-title span{color:#c5f58a}
+    .hero .hero-copy{font-size:clamp(18px,1.65vw,23px);line-height:1.55;max-width:650px;color:#eff7ee;font-weight:500}
+    .hero .eyebrow{font-size:12px;padding:8px 14px;letter-spacing:1.5px;background:#174c30a8}
+    .hero .hero-actions{margin-top:32px;gap:14px}
+    .hero .hero-actions .btn{padding:16px 25px;border-radius:12px;font-size:16px}
+    .hero .hero-btn{background:#bff276;box-shadow:0 5px 20px #071f1433}
+    .hero .outline{border:1px solid #ffffffa8;background:#ffffff14}
+    .site-header .brand,.section h2,.section h3,.quote-info h2,.confirmation h3,footer h3{font-family:"Manrope",ui-sans-serif,system-ui,sans-serif}
+    .section h2,.quote-info h2{font-weight:800;letter-spacing:-.05em}
+    .section h2{font-size:clamp(34px,4.1vw,54px);line-height:1.13}
+    .section h3{font-size:21px;font-weight:800;line-height:1.3;letter-spacing:-.035em}
+    .section-heading p{font-size:18px;line-height:1.6}
+    .site-header .nav-links a,.site-header .phone{font-size:15px}
+    .btn{border-radius:11px}
+    #services{background:linear-gradient(180deg,#fff 0%,#f8fbf6 100%)}
+    #services .section-heading{max-width:none;display:grid;grid-template-columns:1.1fr .9fr;column-gap:36px;text-align:left;align-items:end;margin-bottom:32px}
+    #services .section-heading .eyebrow{grid-column:1/-1;justify-self:start;letter-spacing:1.8px}
+    #services .section-heading .eyebrow::before{width:28px;background:#10a66e}
+    #services .section-heading .eyebrow::after{display:none}
+    #services .section-heading h2{margin:10px 0 0}
+    #services .section-heading p{max-width:480px;justify-self:end}
+    .services-grid{gap:22px}
+    .services-grid .service-card{padding:0;min-height:0;overflow:hidden;border:1px solid var(--card-border);border-radius:20px;background:#fff;box-shadow:0 5px 18px #193d2310;display:flex;flex-direction:column}
+    .service-card:nth-child(1){--art-bg:#dcefc5;--card-border:#c5ddad;--art-dark:#376c38;--art-mid:#76a948;--art-light:#b5da71;--art-accent:#f5b842}
+    .service-card:nth-child(2){--art-bg:#f9e6bb;--card-border:#ecd5a2;--art-dark:#8c5025;--art-mid:#d28a37;--art-light:#efb65e;--art-accent:#af602e}
+    .service-card:nth-child(3){--art-bg:#d3ece1;--card-border:#b4d9c9;--art-dark:#27634c;--art-mid:#4c9870;--art-light:#83bd85;--art-accent:#ab7140}
+    .service-card:nth-child(4){--art-bg:#f5dfeb;--card-border:#e6c5d8;--art-dark:#8b4968;--art-mid:#c7779b;--art-light:#edaac6;--art-accent:#f2b740}
+    .service-card:nth-child(5){--art-bg:#dcebcf;--card-border:#c7dcb7;--art-dark:#456b2e;--art-mid:#78a44b;--art-light:#b2d47d;--art-accent:#f3bd4d}
+    .service-card:nth-child(6){--art-bg:#dcebf4;--card-border:#c2dce9;--art-dark:#356780;--art-mid:#629bb0;--art-light:#a3cdd6;--art-accent:#e4a640}
+    .service-art{height:140px;background:var(--art-bg);position:relative;overflow:hidden;display:flex;align-items:end;justify-content:center}
+    .service-art svg{width:100%;height:100%;display:block}
+    .service-art .art-number{position:absolute;top:12px;left:14px;color:var(--art-dark);background:#ffffff80;border:1px solid #ffffff85;border-radius:20px;font-size:11px;letter-spacing:1px;font-weight:700;padding:3px 9px}
+    .service-body{padding:22px 23px 20px;display:flex;flex-direction:column;flex:1}
+    .services-grid .service-card h3{color:#183c28}
+    .services-grid .service-card p{font-size:16px;line-height:1.55;margin:9px 0 16px;flex:1}
+    .service-link{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;font-weight:700;color:var(--art-dark);font-size:14px}
+    .service-link .icon{width:16px;height:16px;transition:transform .2s}
+    .service-link:hover .icon{transform:translateX(4px)}
+    .services-grid .service-card:hover{border-color:var(--art-dark);box-shadow:0 16px 30px #173c2520}
+    .price-card,.review-card{box-shadow:0 5px 18px #193d230a}
+    .quote-layout{border-radius:26px}
+    .quote-info{background:linear-gradient(145deg,#14532d,#103c25)}
+    .faq details{box-shadow:0 3px 10px #183e2408}
+    .site-header .nav-links a{position:relative;padding:8px 0}
+    .site-header .nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:#10a66e;transform:scaleX(0);transition:transform .2s;border-radius:4px}
+    .site-header .nav-links a:hover::after,.site-header .nav-links a:focus-visible::after{transform:scaleX(1)}
+    .pricing .price-card{position:relative;overflow:hidden;border-radius:20px}
+    .pricing .price-card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:#9ac582}
+    .pricing .price-card.featured{background:linear-gradient(155deg,#f0fae8,#fff 52%)}
+    .pricing .price-card.featured::before{background:#208653}
+    .pricing .price-card:last-child::before{background:#dfb15e}
+    .pricing .price{font-family:"Manrope",ui-sans-serif,system-ui,sans-serif}
+    .quote-form input,.quote-form select,.quote-form textarea{background:#fbfdfa;transition:border-color .2s,box-shadow .2s}
+    .quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{outline:none;border-color:#16834d;box-shadow:0 0 0 3px #10b98128}
+    .faq summary:hover{background:#f1f8ed}
+    #reviews{background:linear-gradient(180deg,#fff,#f6faf2)}
+    #reviews .review-card{border-radius:20px;box-shadow:0 6px 20px #193d2310}
+    #reviews .review-card:nth-child(2) .avatar{background:#f9e6bb;color:#805020}
+    #reviews .review-card:nth-child(3) .avatar{background:#dcebf4;color:#356780}
+    footer{background:linear-gradient(120deg,#103c25,#174f30)}
+    @media(max-width:820px){
+      .hero #hero-title{font-size:clamp(44px,7.1vw,64px)}
+      .services-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+      #services .section-heading{grid-template-columns:1fr}
+      #services .section-heading p{justify-self:start;margin-top:10px}
+    }
+    @media(max-width:640px){
+      .hero{min-height:460px}
+      .hero-content{padding-block:55px 60px}
+      .hero #hero-title{font-size:clamp(37px,9.1vw,55px);letter-spacing:-.055em;margin:20px 0 17px}
+      .hero .hero-copy{font-size:18px}
+      .hero .hero-actions .btn{font-size:15px;padding:13px 16px}
+      .hero .hero-actions{gap:10px;margin-top:24px}
+      .services-grid{grid-template-columns:1fr}
+      .service-art{height:145px}
+      .service-body{padding:20px}
+      .section h2{font-size:clamp(32px,8vw,42px)}
+      .section-heading p{font-size:16px}
+    }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="brand-icon" viewBox="0 0 40 40"><path d="M6 31h28M11 28c0-8-2-12-5-17 7 3 12 8 14 17M19 28c0-10 2-17 7-23-1 8-1 15-4 23M24 28c2-7 6-12 12-15-3 5-5 10-6 15" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="landscape-base" viewBox="0 0 360 140">
+      <circle cx="302" cy="28" r="15" fill="var(--art-accent)" opacity=".75"/>
+      <path d="M0 101Q67 75 135 99T260 91T360 90V140H0Z" fill="var(--art-light)"/>
+      <path d="M0 116Q80 94 159 111T360 105V140H0Z" fill="var(--art-mid)"/>
+      <path d="M0 132Q72 109 150 125T360 119" fill="none" stroke="var(--art-dark)" stroke-opacity=".27" stroke-width="2"/>
+      <path d="m23 111 4-7 3 7m20-5 4-6 3 6m267-5 4-7 3 7m15 8 4-7 3 7" fill="none" stroke="var(--art-dark)" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="art-mowing" viewBox="0 0 360 140">
+      <use href="#landscape-base" width="360" height="140"/>
+      <g stroke="var(--art-dark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m200 92-30-49h-22" fill="none" stroke-width="5"/>
+        <path d="M190 94q4-17 24-18h22q16 3 19 20" fill="var(--art-light)"/>
+        <path d="M179 96q5-9 16-9h56q13 1 17 13l-4 5h-84z" fill="var(--art-dark)"/>
+        <circle cx="194" cy="104" r="9" fill="var(--art-light)"/><circle cx="251" cy="104" r="9" fill="var(--art-light)"/>
+        <path d="M214 76v-7h19v7" fill="var(--art-accent)"/>
+      </g>
+      <path d="m113 110 26-4m-40 13 32-5" stroke="var(--art-dark)" opacity=".45" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="art-cleanup" viewBox="0 0 360 140">
+      <use href="#landscape-base" width="360" height="140"/>
+      <g stroke="var(--art-dark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m199 96 39-68" fill="none" stroke-width="5"/>
+        <path d="m190 88 27 15-9 14-30-17z" fill="var(--art-accent)"/>
+        <path d="m181 100-5 9m12-5-5 9m12-5-5 9m12-5-5 9m12-7-4 7" fill="none"/>
+        <path d="M125 69q13-15 27-11-3 17-22 19zM146 88q10-13 23-10-4 15-19 17z" fill="var(--art-accent)"/>
+        <path d="m125 79 20-15m0 32 17-12" fill="none" stroke-width="2"/>
+      </g>
+    </symbol>
+    <symbol id="art-hedge" viewBox="0 0 360 140">
+      <use href="#landscape-base" width="360" height="140"/>
+      <g stroke="var(--art-dark)" stroke-width="3" stroke-linejoin="round">
+        <path d="M118 101V69q-1-17 16-18 6-16 23-10 12-14 27-4 16-8 28 4 16-8 27 4 19-2 25 15 15 1 16 18v23z" fill="var(--art-mid)"/>
+        <path d="M130 74q16-12 31 0t31 0 31 0 31-1" fill="none" opacity=".6"/>
+        <path d="M138 100v9m117-9v9" fill="none" stroke-width="5"/>
+      </g>
+      <g stroke="var(--art-dark)" fill="none" stroke-width="3" stroke-linecap="round"><circle cx="94" cy="66" r="7"/><circle cx="94" cy="84" r="7"/><path d="m100 70 30 18m-30-1 30-18"/></g>
+    </symbol>
+    <symbol id="art-flowers" viewBox="0 0 360 140">
+      <use href="#landscape-base" width="360" height="140"/>
+      <path d="M100 113q69-29 169-2-55 19-169 2" fill="var(--art-dark)" opacity=".75"/>
+      <g stroke="var(--art-dark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M145 107V67m40 38V51m42 56V71" fill="none"/>
+        <path d="M145 93q-17-14-22-8 5 14 22 15m40-14q15-14 24-10-7 13-24 17m42 4q-13-13-21-8 6 12 21 15" fill="var(--art-mid)"/>
+        <path d="M145 55q9-9 13 2 12 0 8 11-2 8-12 8-6 10-14 1-13 0-12-10-1-10 10-9zM185 35q9-9 14 3 13 1 10 11-2 10-13 10-8 10-16 1-12 1-14-10 0-10 12-10zM227 59q9-8 14 3 11 1 9 10-3 9-13 8-6 8-14 0-11 1-13-8-1-9 11-10z" fill="var(--art-light)"/>
+        <circle cx="146" cy="67" r="5" fill="var(--art-accent)"/><circle cx="186" cy="48" r="5" fill="var(--art-accent)"/><circle cx="228" cy="71" r="5" fill="var(--art-accent)"/>
+      </g>
+    </symbol>
+    <symbol id="art-nutrition" viewBox="0 0 360 140">
+      <use href="#landscape-base" width="360" height="140"/>
+      <g stroke="var(--art-dark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m142 45 41 1-5 13 9 43q1 9-10 10h-47q-9-2-7-10l13-43z" fill="var(--art-light)"/>
+        <path d="m139 53 40 1m-47 39h48" fill="none"/>
+        <path d="M153 87q-5-17 13-23 5 15-13 23z" fill="var(--art-mid)"/>
+        <path d="M219 110V70m0 18q-18-1-24-17 18 0 24 17m0-8q0-19 22-24-2 20-22 24" fill="var(--art-mid)"/>
+      </g>
+      <g fill="var(--art-accent)"><circle cx="199" cy="111" r="3"/><circle cx="207" cy="116" r="2"/><circle cx="192" cy="118" r="2.5"/></g>
+    </symbol>
+    <symbol id="art-aeration" viewBox="0 0 360 140">
+      <use href="#landscape-base" width="360" height="140"/>
+      <g stroke="var(--art-dark)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m199 85-29-47h-24" fill="none" stroke-width="5"/>
+        <path d="M179 85h63l14 17h-86z" fill="var(--art-light)"/>
+        <path d="M191 85V70h35l12 15" fill="var(--art-mid)"/>
+        <circle cx="181" cy="105" r="9" fill="var(--art-accent)"/><circle cx="244" cy="105" r="9" fill="var(--art-accent)"/>
+        <path d="m195 104 3 8m10-8 3 8m10-8 3 8" fill="none"/>
+      </g>
+      <g fill="var(--art-dark)" opacity=".5"><ellipse cx="133" cy="115" rx="4" ry="2"/><ellipse cx="147" cy="119" rx="4" ry="2"/><ellipse cx="119" cy="121" rx="4" ry="2"/></g>
+    </symbol>
+  </svg>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="GreenLine Lawn Care home"><span class="brand-mark"><svg aria-hidden="true"><use href="#brand-icon"/></svg></span><span>GreenLine<small>Lawn Care</small></span></a>
+      <nav class="nav-links" aria-label="Main navigation"><a href="#services">Services</a><a href="#packages">Packages</a><a href="#faqs">FAQs</a><a href="#reviews">Reviews</a></nav>
+      <div class="nav-actions"><a class="phone" href="tel:+14695550192"><i data-icon="phone"></i>(469) 555-0192</a><a class="btn primary" href="#quote">Get Free Quote <i data-icon="arrow-right"></i></a></div>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu"><i data-icon="menu"></i></button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden><a href="#services">Services</a><a href="#packages">Packages</a><a href="#faqs">FAQs</a><a href="#reviews">Reviews</a><a href="tel:+14695550192">(469) 555-0192</a><a class="btn primary" href="#quote">Get Free Quote</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-content">
+        <div class="eyebrow"><span class="dot"></span> Your local DFW lawn care team</div>
+        <h1 id="hero-title">A Greener, Cleaner Lawn.<br><span>Without Lifting a Finger.</span></h1>
+        <p class="hero-copy">Reliable weekly mowing, crisp edging, and HOA-ready results for Dallas, Plano, and the surrounding suburbs.</p>
+        <div class="hero-actions flex flex-wrap gap-3"><a class="btn hero-btn" href="#quote">Get a Free Quote <i data-icon="arrow-right"></i></a><a class="btn outline" href="#packages">View Packages <i data-icon="chevron-down"></i></a></div>
+      </div>
+      <div class="location-tag"><i data-icon="map-pin"></i><span>Serving Dallas–Fort Worth</span></div>
+    </section>
+    <div class="trust"><div class="wrap trust-inner">
+      <div class="trust-item"><span class="trust-icon"><i data-icon="clipboard-check"></i></span>No Annual Contracts</div>
+      <div class="trust-item"><span class="trust-icon"><i data-icon="shield-check"></i></span>100% Satisfaction Guarantee</div>
+      <div class="trust-item"><span class="trust-icon"><i data-icon="star"></i></span>4.9/5 Local Reviews</div>
+    </div></div>
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-heading reveal"><span class="eyebrow">Our services</span><h2>What Services We Provide</h2><p>From weekly cuts to seasonal refreshes, we care for your yard through North Texas heat and changing seasons.</p></div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-art" aria-hidden="true"><span class="art-number">01</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-mowing"/></svg></div>
+            <div class="service-body"><h3>Weekly Lawn Mowing &amp; Edging</h3><p>Consistent cuts, defined borders, and clean walkways for a polished lawn every week.</p><a class="service-link" href="#quote" data-service="Weekly Lawn Mowing &amp; Edging">Request service <i data-icon="arrow-right"></i></a></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-art" aria-hidden="true"><span class="art-number">02</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-cleanup"/></svg></div>
+            <div class="service-body"><h3>Spring &amp; Fall Yard Cleanup</h3><p>Clear leaves and seasonal debris to keep your outdoor spaces tidy and healthy.</p><a class="service-link" href="#quote" data-service="Spring &amp; Fall Yard Cleanup">Request service <i data-icon="arrow-right"></i></a></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-art" aria-hidden="true"><span class="art-number">03</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-hedge"/></svg></div>
+            <div class="service-body"><h3>Bush &amp; Hedge Trimming</h3><p>Shape overgrown shrubs and hedges for neat, balanced curb appeal.</p><a class="service-link" href="#quote" data-service="Bush &amp; Hedge Trimming">Request service <i data-icon="arrow-right"></i></a></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-art" aria-hidden="true"><span class="art-number">04</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-flowers"/></svg></div>
+            <div class="service-body"><h3>Mulching &amp; Flower Bed Care</h3><p>Refresh beds with mulch and clean edges to help retain moisture in summer.</p><a class="service-link" href="#quote" data-service="Mulching &amp; Flower Bed Care">Request service <i data-icon="arrow-right"></i></a></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-art" aria-hidden="true"><span class="art-number">05</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-nutrition"/></svg></div>
+            <div class="service-body"><h3>Weed Control &amp; Fertilization</h3><p>Target weeds and support healthy growth with care suited to your turf and soil.</p><a class="service-link" href="#quote" data-service="Weed Control &amp; Fertilization">Request service <i data-icon="arrow-right"></i></a></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-art" aria-hidden="true"><span class="art-number">06</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-aeration"/></svg></div>
+            <div class="service-body"><h3>Core Aeration &amp; Overseeding</h3><p>Help ease compacted DFW clay and encourage fuller growth where seeding is suitable.</p><a class="service-link" href="#quote" data-service="Core Aeration &amp; Overseeding">Request service <i data-icon="arrow-right"></i></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section pricing" id="packages">
+      <div class="wrap">
+        <div class="section-heading reveal"><span class="eyebrow">Simple pricing</span><h2>Choose Your Care Package</h2><p>Clear starting prices for your lawn. Pick a package to start your free quote request.</p></div>
+        <div class="pricing-grid">
+          <article class="price-card reveal"><h3>Basic Cut</h3><div class="price">$45 <small>/ visit</small></div><ul class="features"><li><i data-icon="check"></i>Lawn mowing</li><li><i data-icon="check"></i>String trimming</li><li><i data-icon="check"></i>Edging</li><li><i data-icon="check"></i>Blow off walkways &amp; driveways</li></ul><button class="btn" data-package="Basic Cut">Select Package <i data-icon="arrow-right"></i></button></article>
+          <article class="price-card featured reveal"><span class="popular"><i data-icon="star"></i>Most Popular</span><h3>Complete Care</h3><div class="price">$85 <small>/ visit</small></div><ul class="features"><li><i data-icon="check"></i>Everything in Basic Cut</li><li><i data-icon="check"></i>Bush trimming</li><li><i data-icon="check"></i>Weed spot-treatment</li><li><i data-icon="check"></i>Flower bed edging</li></ul><button class="btn" data-package="Complete Care">Select Package <i data-icon="arrow-right"></i></button></article>
+          <article class="price-card reveal"><h3>Seasonal Full Cleanup</h3><div class="price">$199 <small>/ one-time</small></div><ul class="features"><li><i data-icon="check"></i>Heavy leaf removal</li><li><i data-icon="check"></i>Debris haul-away</li><li><i data-icon="check"></i>Deep edging</li><li><i data-icon="check"></i>Mulch prep</li></ul><button class="btn" data-package="Seasonal Full Cleanup">Select Package <i data-icon="arrow-right"></i></button></article>
+        </div>
+        <p class="local-note">Prices in USD. Final pricing depends on lawn size and conditions.</p>
+      </div>
+    </section>
+    <section class="section" id="quote">
+      <div class="wrap">
+        <div class="section-heading reveal"><span class="eyebrow">Get started</span><h2>Ask for a Quote</h2><p>Tell us a little about your yard and prepare your free quote request.</p></div>
+        <div class="quote-layout">
+          <aside class="quote-info">
+            <span class="eyebrow">Local lawn care</span><h2>Let’s get your yard on track.</h2><p>Serving Dallas, Plano, Frisco, Richardson, and nearby DFW suburbs.</p>
+            <div class="contact-list">
+              <div class="contact-line"><i data-icon="map-pin"></i><span><strong>Service area</strong>Dallas–Fort Worth, TX</span></div>
+              <div class="contact-line"><i data-icon="clock"></i><span><strong>Hours</strong>Mon–Sat, 7 AM–6 PM</span></div>
+              <div class="contact-line"><i data-icon="phone"></i><span><strong>Phone</strong><a href="tel:+14695550192">(469) 555-0192</a></span></div>
+              <div class="contact-line"><i data-icon="mail"></i><span><strong>Email</strong><a href="mailto:hello@greenlinelawn.example">hello@greenlinelawn.example</a></span></div>
+            </div>
+            <div class="steps" aria-label="Booking process"><div class="step"><b>1</b>Enter Details</div><div class="step"><b>2</b>Get Your Estimate</div><div class="step"><b>3</b>Relax While We Mow</div></div>
+          </aside>
+          <div class="quote-form">
+            <form id="quote-form">
+              <div class="form-grid">
+                <div class="field"><label for="name">Full Name</label><input id="name" name="name" autocomplete="name" placeholder="Your full name" required maxlength="100"></div>
+                <div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(469) 555-0123" required maxlength="25"></div>
+                <div class="field full"><label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+                <div class="field full"><label for="address">Street Address</label><input id="address" name="address" autocomplete="street-address" placeholder="Street, city, ZIP code" required maxlength="200"></div>
+                <div class="field"><label for="size">Lawn Size</label><select id="size" name="size" required><option value="">Select size</option><option>Small</option><option>Medium</option><option>Large</option><option>Commercial</option></select></div>
+                <div class="field"><label for="service">Service / Package</label><select id="service" name="service" required><option value="">Select service</option><optgroup label="Packages"><option>Basic Cut</option><option>Complete Care</option><option>Seasonal Full Cleanup</option></optgroup><optgroup label="Services"><option>Weekly Lawn Mowing &amp; Edging</option><option>Spring &amp; Fall Yard Cleanup</option><option>Bush &amp; Hedge Trimming</option><option>Mulching &amp; Flower Bed Care</option><option>Weed Control &amp; Fertilization</option><option>Core Aeration &amp; Overseeding</option></optgroup></select></div>
+                <div class="field full"><label for="notes">Notes <span style="font-weight:400">(optional)</span></label><textarea id="notes" name="notes" placeholder="Tell us about gates, pets, or special requests" maxlength="1000"></textarea></div>
+              </div>
+              <button class="btn primary" type="submit">Review Quote Request <i data-icon="arrow-right"></i></button>
+              <p class="form-note">Your request stays in this browser until you share it.</p>
+            </form>
+            <div id="confirmation" class="confirmation" hidden aria-live="polite" tabindex="-1">
+              <h3><i data-icon="check-circle"></i>Request summary ready</h3><p>Review your details below. No request has been sent. Use the email button to share it with the business.</p>
+              <dl id="summary-details"></dl>
+              <div class="hero-actions" style="margin-top:17px"><a class="btn primary" id="email-request" href="mailto:hello@greenlinelawn.example"><i data-icon="mail"></i>Email Request</a><button class="btn" type="button" id="edit-request" style="border-color:#b6d1bb;color:#14532d">Edit Details</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section faq" id="faqs">
+      <div class="wrap faq-layout">
+        <div class="faq-intro reveal"><span class="eyebrow">Good to know</span><h2>Frequently Asked Questions</h2><p>Answers to common questions about lawn care in the DFW area.</p></div>
+        <div class="faq-list reveal">
+          <details><summary>Do I need to sign a long-term contract?<i data-icon="chevron-down"></i></summary><div class="answer"><div><p>No. Our recurring lawn care has no annual contract. You can discuss schedule changes or cancellation with the team.</p></div></div></details>
+          <details><summary>Do I need to be home while you mow?<i data-icon="chevron-down"></i></summary><div class="answer"><div><p>No. Please provide access to the yard, secure pets, and let us know about any locked gates or obstacles.</p></div></div></details>
+          <details><summary>What happens if it rains on my service day?<i data-icon="chevron-down"></i></summary><div class="answer"><div><p>We’ll reschedule for the next suitable opening when the lawn is safe to mow. Wet clay soil can be easily damaged by equipment.</p></div></div></details>
+          <details><summary>Do you haul away yard clippings and leaves?<i data-icon="chevron-down"></i></summary><div class="answer"><div><p>Routine mowing generally mulches clippings back into the lawn. Seasonal Full Cleanup includes heavy leaf removal and debris haul-away.</p></div></div></details>
+          <details><summary>How does payment work?<i data-icon="chevron-down"></i></summary><div class="answer"><div><p>Payment arrangements are confirmed with your estimate. Ask about per-visit billing and available payment methods before booking.</p></div></div></details>
+          <details><summary>Which areas do you serve?<i data-icon="chevron-down"></i></summary><div class="answer"><div><p>We serve Dallas, Plano, Frisco, Richardson, Lake Highlands, and surrounding DFW suburbs. Include your ZIP code in your quote request to confirm coverage.</p></div></div></details>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="reviews">
+      <div class="wrap">
+        <div class="section-heading reveal"><span class="eyebrow">Customer reviews</span><h2>What Neighbors Are Saying</h2><p>Local stories about dependable service and a lawn that looks great.</p></div>
+        <div class="reviews-grid">
+          <article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></div><p>“Right on time every week. The edging along our driveway looks incredibly clean, and the price has been fair.”</p><div class="review-person"><span class="avatar">JM</span><span><strong>Jordan M.</strong><small>Plano, TX</small></span></div></article>
+          <article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></div><p>“They shaped our hedges and cleaned up every last leaf. The front yard looked ready for the weekend.”</p><div class="review-person"><span class="avatar">AL</span><span><strong>Alex L.</strong><small>Frisco, TX</small></span></div></article>
+          <article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars"><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i><i data-icon="star"></i></div><p>“Easy scheduling and a great cut. I especially appreciate how carefully they blow off the front walk.”</p><div class="review-person"><span class="avatar">SR</span><span><strong>Sam R.</strong><small>Lake Highlands, Dallas</small></span></div></article>
+        </div>
+        <p class="local-note">Illustrative reviews for this website preview.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <div class="footer-grid">
+      <div><a class="brand" href="#top"><span class="brand-mark"><svg aria-hidden="true"><use href="#brand-icon"/></svg></span><span>GreenLine<small>Lawn Care</small></span></a><p>Reliable lawn mowing and yard grooming for Dallas–Fort Worth homes and businesses.</p></div>
+      <div><h3>Quick Links</h3><div class="footer-links"><a href="#services">Services</a><a href="#packages">Packages</a><a href="#quote">Free Quote</a><a href="#faqs">FAQs</a><a href="#reviews">Reviews</a></div></div>
+      <div><h3>Contact &amp; Coverage</h3><div class="footer-links"><a href="tel:+14695550192">(469) 555-0192</a><a href="mailto:hello@greenlinelawn.example">hello@greenlinelawn.example</a><p>Dallas, Plano, Frisco, Richardson &amp; nearby suburbs</p></div></div>
+    </div>
+    <div class="copyright">© <span id="year">2026</span> GreenLine Lawn Care. All rights reserved.</div>
+  </div></footer>
+  <script>
+    // Local Lucide-style SVG paths keep icons visible if the CDN is unavailable.
+    const paths = {
+      'arrow-right':'<path d="M5 12h14m-7-7 7 7-7 7"/>',
+      'chevron-down':'<path d="m6 9 6 6 6-6"/>',
+      'phone':'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19 19 0 0 1-8.3-3 19 19 0 0 1-6-6 19 19 0 0 1-3-8.4A2 2 0 0 1 4.5 2h3a2 2 0 0 1 2 1.7l.4 2.8a2 2 0 0 1-.6 1.7L8 9.5a16 16 0 0 0 6.5 6.5l1.3-1.3a2 2 0 0 1 1.7-.6l2.8.4a2 2 0 0 1 1.7 2.4z"/>',
+      'menu':'<path d="M4 6h16M4 12h16M4 18h16"/>',
+      'x':'<path d="m6 6 12 12M18 6 6 18"/>',
+      'map-pin':'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/>',
+      'clipboard-check':'<rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4V2h6v2M9 13l2 2 4-5"/>',
+      'shield-check':'<path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/>',
+      'star':'<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2 2 9.3l6.9-1z"/>',
+      'scissors':'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="m8.5 7.5 12 12m-12-3 12-12"/>',
+      'leaf':'<path d="M20 3C9 3 4 7 4 14a6 6 0 0 0 6 6c7 0 10-7 10-17zM3 22c3-7 7-11 13-15"/>',
+      'trees':'<path d="m9 2-5 8h3l-4 6h5v5m1-19 5 8h-3l4 6h-5m7-10 4 6h-2l3 5h-5v4"/>',
+      'flower-2':'<circle cx="12" cy="10" r="3"/><path d="M12 7c-5-9-10 0-5 3-6 4 1 10 5 4 4 6 11 0 5-4 5-3 0-12-5-3zM12 14v8m0-3c-2-3-4-3-6-3m6 4c2-3 4-4 6-4"/>',
+      'sprout':'<path d="M12 22V12M12 15C5 15 3 11 3 6c6 0 9 3 9 9zm0-3c0-6 3-9 9-9 0 6-3 9-9 9z"/>',
+      'shovel':'<path d="m14 4 3-3 6 6-3 3-6-6zm2 3-9 9m-2-2 5 5-4 4H1v-5z"/>',
+      'check':'<path d="m5 12 4 4L19 6"/>',
+      'check-circle':'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+      'clock':'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+      'mail':'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>'
+    };
+    document.querySelectorAll('[data-icon]').forEach(el => {
+      const name = el.dataset.icon;
+      el.outerHTML = '<svg class="icon" data-lucide="' + name + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (paths[name] || '') + '</svg>';
+    });
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) window.lucide.createIcons({attrs:{class:'icon','aria-hidden':'true',focusable:'false'}});
+    });
+    const menuButton = document.getElementById('menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    function setMenu(open) {
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+      mobileNav.hidden = !open;
+      mobileNav.classList.toggle('open', open);
+      menuButton.innerHTML = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">' + paths[open ? 'x' : 'menu'] + '</svg>';
+    }
+    menuButton.addEventListener('click', () => setMenu(menuButton.getAttribute('aria-expanded') !== 'true'));
+    mobileNav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !mobileNav.hidden) {setMenu(false);menuButton.focus();} });
+    window.matchMedia('(min-width: 821px)').addEventListener('change', e => {if(e.matches) setMenu(false);});
+    const form = document.getElementById('quote-form');
+    const confirmation = document.getElementById('confirmation');
+    const phoneInput = document.getElementById('phone');
+    phoneInput.addEventListener('input', () => {
+      const digits = phoneInput.value.replace(/\D/g, '');
+      const valid = /^[+0-9() .-]+$/.test(phoneInput.value) && digits.length >= 10 && digits.length <= 15;
+      phoneInput.setCustomValidity(phoneInput.value && !valid ? 'Enter a phone number with 10 to 15 digits.' : '');
+    });
+    function selectService(value) {
+      document.getElementById('service').value = value;
+      form.hidden = false;
+      confirmation.hidden = true;
+    }
+    document.querySelectorAll('[data-package]').forEach(button => button.addEventListener('click', () => {
+      selectService(button.dataset.package);
+      document.getElementById('quote').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+    }));
+    document.querySelectorAll('[data-service]').forEach(link => link.addEventListener('click', () => {
+      selectService(link.dataset.service);
+    }));
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      const data = new FormData(form);
+      const fields = [['name','Name'],['phone','Phone'],['email','Email'],['address','Address'],['size','Lawn size'],['service','Service'],['notes','Notes']];
+      const details = document.getElementById('summary-details');
+      details.replaceChildren();
+      const lines = [];
+      fields.forEach(([key,label]) => {
+        const value = String(data.get(key) || '').trim();
+        if (!value) return;
+        const dt = document.createElement('dt'), dd = document.createElement('dd');
+        dt.textContent = label; dd.textContent = value;
+        details.append(dt,dd); lines.push(label + ': ' + value);
+      });
+      document.getElementById('email-request').href = 'mailto:hello@greenlinelawn.example?subject=' + encodeURIComponent('GreenLine free quote request') + '&body=' + encodeURIComponent(lines.join('\n'));
+      form.hidden = true; confirmation.hidden = false; confirmation.focus();
+    });
+    document.getElementById('edit-request').addEventListener('click', () => {
+      confirmation.hidden = true; form.hidden = false; document.getElementById('name').focus();
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('visible'); entry.target.classList.remove('pending'); observer.unobserve(entry.target); }
+      }), {threshold:0.08});
+      document.querySelectorAll('.reveal').forEach(el => {el.classList.add('pending'); observer.observe(el);});
+    }
+  </script>
+</body>
+</html>
