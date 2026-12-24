@@ -1,0 +1,80 @@
+/* GreenLine photography, motion and contact experience */
+.hero::before{z-index:-3;background-image:url("mowing.jpg")}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;pointer-events:none}
+.hero .hero-content{position:relative;z-index:1}
+.video-control{position:absolute;z-index:2;left:max(16px,calc((100% - 1180px)/2));bottom:14px;border:1px solid #ffffff80;border-radius:100px;padding:7px 12px;background:#103822c9;color:white;font:inherit;font-size:12px;cursor:pointer}
+.video-control[hidden]{display:none}
+.hero h1{font-size:clamp(44px,6.1vw,90px);line-height:1.02;letter-spacing:-.065em;text-wrap:balance}
+.hero h1 span{color:#c4f58a}
+.hero .hero-content>*{animation:green-enter .7s both}
+.hero .hero-content>:nth-child(2){animation-delay:.08s}
+.hero .hero-content>:nth-child(3){animation-delay:.16s}
+.hero .hero-content>:nth-child(4){animation-delay:.24s}
+@keyframes green-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.service-photo{position:relative;overflow:hidden;aspect-ratio:1.75;background:#dce9d7}
+.service-photo img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .55s ease}
+.service-photo::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#142c1c55);pointer-events:none}
+.service-card:hover .service-photo img{transform:scale(1.055)}
+.photo-number{position:absolute;z-index:1;left:14px;bottom:14px;border:1px solid #ffffff80;background:#173d2cbf;color:white;font-size:12px;font-weight:800;letter-spacing:.1em;border-radius:100px;padding:6px 10px}
+.service-card:nth-child(6n+1){--card-border:#bfd9a1;--accent:#528b37}
+.service-card:nth-child(6n+2){--card-border:#ebc99c;--accent:#a96822}
+.service-card:nth-child(6n+3){--card-border:#b8d5bf;--accent:#348253}
+.service-card:nth-child(6n+4){--card-border:#e4c1cc;--accent:#ac526e}
+.service-card:nth-child(6n+5){--card-border:#b8d8df;--accent:#28798a}
+.service-card:nth-child(6n+6){--card-border:#d6c7e6;--accent:#755795}
+.service-card .service-link{color:var(--accent,#246b39)}
+.service-card .service-body{border-top:3px solid var(--card-border)}
+.service-card{transition:transform .25s ease,box-shadow .25s ease}
+.service-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px #183d2320}
+.reviews-grid{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.reviews-grid::-webkit-scrollbar{display:none}
+.reviews-grid .review-card{flex:0 0 calc((100% - 18px)/2);scroll-snap-align:start;min-width:0}
+.reviews-grid::after{content:"";flex:0 0 calc((100% - 18px)/2 - 18px)}
+.review-controls{display:flex;gap:10px;align-items:center;margin-top:18px}
+.review-controls button,.survey-close,.survey-back{border:1px solid #b9d2bd;background:#fff;color:#174a2b;border-radius:100px;min-height:42px;padding:8px 15px;font:inherit;font-weight:700;cursor:pointer}
+.review-controls button:hover,.survey-close:hover,.survey-back:hover{background:#e6f4df}
+.review-controls .review-count{font-size:14px;font-weight:700;color:#34563d;margin-inline-start:auto}
+.sticky-contact{position:fixed;z-index:20;right:22px;bottom:22px;display:flex;gap:9px;padding:7px;border-radius:20px;background:#f8fff2eF;border:1px solid #bad0b4;box-shadow:0 8px 32px #102b1c35;backdrop-filter:blur(12px)}
+.sticky-contact button{display:flex;gap:8px;align-items:center;justify-content:center;border:0;border-radius:14px;min-height:46px;padding:10px 18px;font:inherit;font-weight:800;cursor:pointer;transition:transform .2s,background .2s}
+.sticky-contact button:hover{transform:translateY(-2px)}
+.sticky-contact .sticky-quote{background:#baf276;color:#12351e}
+.sticky-contact .sticky-call{background:#164b2b;color:white}
+.sticky-contact svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.green-survey{width:min(540px,calc(100% - 28px));max-height:calc(100dvh - 28px);padding:0;border:1px solid #b9d2bd;border-radius:24px;color:#173b25;background:#fff;box-shadow:0 24px 80px #081e1490;overflow:auto}
+.green-survey[open]{animation:green-enter .25s ease both}
+.green-survey::backdrop{background:#0b241bc2;backdrop-filter:blur(4px)}
+.survey-banner{position:relative;min-height:150px;padding:24px 26px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:linear-gradient(90deg,#103721ed,#123e29a0),url("mowing.jpg") center 55%/cover}
+.survey-banner h2{font-size:clamp(25px,4vw,34px);line-height:1.1;letter-spacing:-.04em;margin:7px 38px 0 0;color:#fff}
+.survey-kicker{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#d5faab}
+.survey-close{position:absolute;top:14px;right:14px;min-height:36px;width:36px;padding:0;border:1px solid #ffffff80;background:#123822b8;color:white;font-size:23px;line-height:1}
+.survey-content{padding:23px 26px 26px}
+.survey-progress{display:flex;gap:6px;margin-bottom:18px}
+.survey-progress span{height:5px;border-radius:10px;background:#dfe9dd;flex:1}
+.survey-progress span.active{background:#5b9b37}
+.survey-content h3{margin:0 0 8px;font-size:23px;letter-spacing:-.035em}
+.survey-content p{margin:0 0 15px;line-height:1.5;color:#496451}
+.survey-field{display:grid;gap:5px;margin:0 0 13px}
+.survey-field label{font-size:14px;font-weight:750}
+.survey-field input,.survey-field select,.survey-field textarea{width:100%;box-sizing:border-box;border:1px solid #b6cbb8;background:#fbfdf9;border-radius:11px;padding:11px 12px;font:inherit;color:#173b25}
+.survey-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-top:17px}
+.survey-next,.survey-share{background:#184e2d;color:#fff;border:0;border-radius:12px;padding:12px 18px;min-height:44px;font:inherit;font-weight:750;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.survey-next:hover,.survey-share:hover{background:#25643c}
+.survey-content [hidden]{display:none!important}
+.survey-note{font-size:13px!important;color:#526655!important}
+.survey-summary{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f7eb;border-radius:12px;padding:12px;font-size:14px}
+:where(.sticky-contact,.green-survey,.review-controls) :focus-visible{outline:3px solid #73a842;outline-offset:3px}
+@media(max-width:700px){
+ .hero h1{font-size:clamp(40px,10vw,60px)}
+ .reviews-grid .review-card{flex-basis:100%}
+ .reviews-grid::after{display:none}
+ .sticky-contact{right:10px;bottom:max(10px,env(safe-area-inset-bottom));padding:5px;border-radius:16px}
+ .sticky-contact button{padding:9px 14px;min-height:42px}
+ body{padding-bottom:68px}
+ .survey-content{padding:18px 19px 21px}
+ .survey-banner{padding:19px;min-height:120px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+ .hero-video{display:none}
+ .hero::before{background-image:url("mowing.jpg")}
+}

@@ -38,7 +38,7 @@
     .menu-toggle{display:none;border:1px solid var(--line);border-radius:9px;background:white;color:var(--forest);width:43px;height:43px;align-items:center;justify-content:center}
     .mobile-nav{display:none}
     .hero{position:relative;isolation:isolate;min-height:540px;display:flex;align-items:center;background:#214c2d;overflow:hidden}
-    .hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:url('https://images.unsplash.com/photo-1734303023491-db8037a21f09?auto=format&fit=crop&w=2400&q=85');background-size:cover;background-position:center 53%}
+    .hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:url('assets/mowing.jpg');background-size:cover;background-position:center 53%}
     .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,35,19,.94) 0%,rgba(11,43,23,.83) 32%,rgba(13,43,23,.38) 65%,rgba(13,43,23,.14) 100%),linear-gradient(0deg,rgba(9,31,17,.24),transparent 45%)}
     .hero-content{padding-block:72px 78px;color:white}
     .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--forest)}
@@ -233,6 +233,8 @@
       .section-heading p{font-size:16px}
     }
   </style>
+  <link rel="stylesheet" href="assets/greenline.css">
+  <script defer src="assets/greenline.js"></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
@@ -317,6 +319,7 @@
   </header>
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/mowing.jpg" aria-hidden="true"><source src="assets/mowing-hero.mp4" type="video/mp4"></video>
       <div class="wrap hero-content">
         <div class="eyebrow"><span class="dot"></span> Your local DFW lawn care team</div>
         <h1 id="hero-title">A Greener, Cleaner Lawn.<br><span>Without Lifting a Finger.</span></h1>
@@ -328,34 +331,34 @@
     <div class="trust"><div class="wrap trust-inner">
       <div class="trust-item"><span class="trust-icon"><i data-icon="clipboard-check"></i></span>No Annual Contracts</div>
       <div class="trust-item"><span class="trust-icon"><i data-icon="shield-check"></i></span>100% Satisfaction Guarantee</div>
-      <div class="trust-item"><span class="trust-icon"><i data-icon="star"></i></span>4.9/5 Local Reviews</div>
+      <div class="trust-item"><span class="trust-icon"><i data-icon="star"></i></span>Local DFW Service</div>
     </div></div>
     <section class="section" id="services">
       <div class="wrap">
         <div class="section-heading reveal"><span class="eyebrow">Our services</span><h2>What Services We Provide</h2><p>From weekly cuts to seasonal refreshes, we care for your yard through North Texas heat and changing seasons.</p></div>
         <div class="services-grid">
           <article class="service-card reveal">
-            <div class="service-art" aria-hidden="true"><span class="art-number">01</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-mowing"/></svg></div>
+            <div class="service-photo"><img src="assets/mowing.jpg" alt="A lawn mower cutting green grass" loading="lazy" decoding="async"><span class="photo-number">01</span></div>
             <div class="service-body"><h3>Weekly Lawn Mowing &amp; Edging</h3><p>Consistent cuts, defined borders, and clean walkways for a polished lawn every week.</p><a class="service-link" href="#quote" data-service="Weekly Lawn Mowing &amp; Edging">Request service <i data-icon="arrow-right"></i></a></div>
           </article>
           <article class="service-card reveal">
-            <div class="service-art" aria-hidden="true"><span class="art-number">02</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-cleanup"/></svg></div>
+            <div class="service-photo"><img src="assets/cleanup.jpg" alt="A gardener raking fallen leaves" loading="lazy" decoding="async"><span class="photo-number">02</span></div>
             <div class="service-body"><h3>Spring &amp; Fall Yard Cleanup</h3><p>Clear leaves and seasonal debris to keep your outdoor spaces tidy and healthy.</p><a class="service-link" href="#quote" data-service="Spring &amp; Fall Yard Cleanup">Request service <i data-icon="arrow-right"></i></a></div>
           </article>
           <article class="service-card reveal">
-            <div class="service-art" aria-hidden="true"><span class="art-number">03</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-hedge"/></svg></div>
+            <div class="service-photo"><img src="assets/hedges.jpg" alt="A gardener trimming a hedge" loading="lazy" decoding="async"><span class="photo-number">03</span></div>
             <div class="service-body"><h3>Bush &amp; Hedge Trimming</h3><p>Shape overgrown shrubs and hedges for neat, balanced curb appeal.</p><a class="service-link" href="#quote" data-service="Bush &amp; Hedge Trimming">Request service <i data-icon="arrow-right"></i></a></div>
           </article>
           <article class="service-card reveal">
-            <div class="service-art" aria-hidden="true"><span class="art-number">04</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-flowers"/></svg></div>
+            <div class="service-photo"><img src="assets/flower-beds.jpg" alt="Tulips growing in a mulched flower bed" loading="lazy" decoding="async"><span class="photo-number">04</span></div>
             <div class="service-body"><h3>Mulching &amp; Flower Bed Care</h3><p>Refresh beds with mulch and clean edges to help retain moisture in summer.</p><a class="service-link" href="#quote" data-service="Mulching &amp; Flower Bed Care">Request service <i data-icon="arrow-right"></i></a></div>
           </article>
           <article class="service-card reveal">
-            <div class="service-art" aria-hidden="true"><span class="art-number">05</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-nutrition"/></svg></div>
+            <div class="service-photo"><img src="assets/fertilizing.jpg" alt="A worker spreading fertilizer across a field" loading="lazy" decoding="async"><span class="photo-number">05</span></div>
             <div class="service-body"><h3>Weed Control &amp; Fertilization</h3><p>Target weeds and support healthy growth with care suited to your turf and soil.</p><a class="service-link" href="#quote" data-service="Weed Control &amp; Fertilization">Request service <i data-icon="arrow-right"></i></a></div>
           </article>
           <article class="service-card reveal">
-            <div class="service-art" aria-hidden="true"><span class="art-number">06</span><svg viewBox="0 0 360 140" preserveAspectRatio="xMidYMid slice"><use href="#art-aeration"/></svg></div>
+            <div class="service-photo"><img src="assets/soil-care.jpg" alt="Hands planting a seedling in prepared soil" loading="lazy" decoding="async"><span class="photo-number">06</span></div>
             <div class="service-body"><h3>Core Aeration &amp; Overseeding</h3><p>Help ease compacted DFW clay and encourage fuller growth where seeding is suitable.</p><a class="service-link" href="#quote" data-service="Core Aeration &amp; Overseeding">Request service <i data-icon="arrow-right"></i></a></div>
           </article>
         </div>
@@ -536,3 +539,4 @@
   </script>
 </body>
 </html>
+
